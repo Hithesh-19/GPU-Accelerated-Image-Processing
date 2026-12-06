@@ -716,13 +716,13 @@ plt.show()
 
 ### Gaussian blur
 <br>
-<img width="3035" height="5866" alt="gaussian_blur" src="https://github.com/user-attachments/assets/febee304-c58e-476a-a1cc-4d42f617aa26" />
+<img width="307" height="590" alt="Screenshot 2026-12-06 154510" src="https://github.com/user-attachments/assets/b967ef82-5b25-45b7-b675-f01a6c0cce44" />
 
 <br<
 
 ### GrayScale
 <br>
-<img width="3035" height="5866" alt="grayscale" src="https://github.com/user-attachments/assets/0f06bedd-f667-4580-9b6c-92d09fb74d8e" />
+<img width="320" height="585" alt="image" src="https://github.com/user-attachments/assets/ab12b1d7-3220-49d6-91ba-9e5282df2499" />
 
 <br>
 
